@@ -1,0 +1,52 @@
+{
+  "battery": {
+    "id": "CELL",
+    "capacityWh": 780,
+    "reserveWh": 95,
+    "srMaxW": 190
+  },
+  "branches": {
+    "A": {
+      "w": 145
+    },
+    "B": {
+      "w": 130
+    }
+  },
+  "loads": {
+    "RAIN": {
+      "branch": "A",
+      "runW": 14,
+      "startW": 16,
+      "protection": "continuous"
+    },
+    "PUMP-A": {
+      "branch": "A",
+      "runW": 49,
+      "startW": 95,
+      "protection": "sample"
+    },
+    "PUMP-B": {
+      "branch": "B",
+      "runW": 50,
+      "startW": 91,
+      "protection": "sample"
+    },
+    "COOL": {
+      "branch": "B",
+      "runW": 29,
+      "startW": 49,
+      "protection": "interruptible",
+      "warmLimitC": 6,
+      "maxOffMin": 16
+    }
+  },
+  "meter": {
+    "id": "METER",
+    "counterModWh": 10000,
+    "directions": [
+      "charge",
+      "draw"
+    ]
+  }
+}

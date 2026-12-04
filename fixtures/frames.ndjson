@@ -1,0 +1,12 @@
+{"id": "cap-01", "kind": "balance", "source": "METER", "at": 0, "data": {"wh": 410, "boot": 10, "chargeWh": 9218, "drawWh": 9900}}
+{"id": "cap-02", "kind": "forecast", "source": "WX", "at": 7, "data": {"beginMin": 120, "untilMin": 220, "wh": 120}}
+{"id": "cap-03", "kind": "job", "source": "DESK", "at": 10, "data": {"job": "F-44", "load": "PUMP-A", "earliestMin": 40, "latestMin": 140, "durationMin": 92}}
+{"id": "cap-04", "kind": "protected", "source": "COOL", "at": 12, "data": {"sample": "C-8", "collectMin": 152, "tempC": 3.7, "priorOffMin": 9}}
+{"id": "cap-05", "kind": "draw", "source": "PUMP-A", "at": 40, "data": {"job": "F-44", "action": "running", "sampleMin": 40, "watts": 49}}
+{"id": "cap-06", "kind": "link", "source": "METER", "at": 71, "data": {"online": false}}
+{"id": "cap-07", "kind": "forecast", "source": "WX", "at": 75, "data": {"beginMin": 120, "untilMin": 220, "wh": 16}}
+{"id": "cap-08", "kind": "job", "source": "DESK", "at": 80, "data": {"job": "F-61", "load": "PUMP-B", "earliestMin": 85, "latestMin": 155, "durationMin": 62}}
+{"id": "cap-09", "kind": "command-received", "source": "PUMP-A", "at": 100, "data": {"job": "F-44", "action": "stop"}}
+{"id": "cap-10", "kind": "meter", "source": "METER", "at": 128, "data": {"boot": 10, "chargeWh": 9218, "drawWh": 32, "sampleMin": 107}}
+{"id": "cap-11", "kind": "meter", "source": "METER", "at": 130, "data": {"boot": 11, "chargeWh": 0, "drawWh": 3, "sampleMin": 126}}
+{"id": "cap-12", "kind": "draw", "source": "PUMP-A", "at": 132, "data": {"job": "F-44", "action": "stopped", "sampleMin": 112, "watts": 0}}
